@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GeoSelector Europa</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;500;600;700&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="app-header">
+  <a class="logo" href="#">🌍 GeoSelector Europa</a>
+  <a class="nav-link" id="btnHome">Inicio</a>
+  <div class="spacer"></div>
+  <div class="pin-badge" id="pinBadge">0 pines</div>
+</header>
+
+<!-- ═══════════ BODY ═══════════ -->
+<div class="app-body">
+
+  <!-- ── SIDEBAR ── -->
+  <aside class="sidebar">
+    <div class="sidebar-inner">
+
+      <!-- País -->
+      <div class="filter-block">
+        <label for="selPais">País</label>
+        <select id="selPais">
+          <option value="">Seleccione País</option>
+        </select>
+      </div>
+
+      <!-- Región -->
+      <div class="filter-block">
+        <label for="selRegion">Región</label>
+        <select id="selRegion" disabled>
+          <option value="">Seleccione Región</option>
+        </select>
+      </div>
+
+      <!-- Ciudad -->
+      <div class="filter-block">
+        <label for="selCiudad">Ciudad</label>
+        <select id="selCiudad" disabled>
+          <option value="">Seleccione Ciudad</option>
+        </select>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- Info card -->
+      <div class="info-card">
+        <div class="info-row">
+          <span class="info-label">País</span>
+          <span class="info-val none" id="infoPais">—</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Región</span>
+          <span class="info-val none" id="infoRegion">—</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Ciudad</span>
+          <span class="info-val none" id="infoCiudad">—</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Pines</span>
+          <span class="info-val" id="infoCount">0</span>
+        </div>
+      </div>
+
+      <!-- Legend -->
+      <div class="legend">
+        <div class="legend-title">Leyenda</div>
+        <div class="legend-items">
+          <div class="legend-item"><div class="legend-dot" style="background:#1e9bd7"></div>Ciudades del país</div>
+          <div class="legend-item"><div class="legend-dot" style="background:#2ecc71"></div>Ciudades de la región</div>
+          <div class="legend-item"><div class="legend-dot" style="background:#e74c3c"></div>Ciudad seleccionada</div>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <button class="btn-reset" id="btnReset" disabled>↺ Restablecer</button>
+    </div>
+  </aside>
+
+  <!-- ── MAP ── -->
+  <div class="map-wrap">
+    <div id="map"></div>
+    <div class="zoom-indicator" id="zoomIndicator">Zoom: 4</div>
+    <div class="hint-bar" id="hintBar">Selecciona un país para comenzar</div>
+  </div>
+
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script/app.js"></script>
+</body>
+</html>
+
+<section class="tech-section leaflet">
+    <div class="tech-header">
+        <img src="https://leafletjs.com/docs/images/logo.png" alt="LeafLet Logo" class="tech-logo-large">
+        <h2 class="tech-title">Leaflet</h2>
+        <span class="tech-count">1 proyectos</span>
+    </div>
+    <div class="projects-grid">
+        
+        <a href="http://txemaserrano.com/proyectos/leaflet/europa/" class="project-card" target="_blank">
+            <div class="card-header">
+                <img src="https://leafletjs.com/docs/images/logo.png" alt="Leaflet Logo" class="tech-logo-large">
+                <span class="tech-badge-new">Leafllet</span>
+            </div>
+            <div class="card-body">
+                <div class="card-decorative-line"></div>
+                <h3 class="card-title">Capitales Europeas - JSON</h3>
+            </div>
+            <div class="card-footer">
+                <div class="view-button">Ver proyecto →</div>
+            </div>
+        </a>
+     </div>
+</section>
+
